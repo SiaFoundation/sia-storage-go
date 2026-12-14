@@ -3,7 +3,7 @@ module go.sia.tech/siastorage // v0.3.0
 go 1.27.0
 
 require (
-	go.sia.tech/core v0.21.9
+	go.sia.tech/core v0.22.1
 	go.sia.tech/indexd v0.6.5
 	go.uber.org/zap v1.28.0
 	lukechampine.com/frand v1.5.1
